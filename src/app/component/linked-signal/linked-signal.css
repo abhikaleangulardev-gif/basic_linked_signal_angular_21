@@ -1,0 +1,38 @@
+.thumb-list {
+  display: flex;
+  justify-content: center;   /* center align */
+  align-items: center;
+  gap: 20px;                 /* space between mobiles */
+  padding: 20px;
+  background-color: #a7c7c7; /* light background */
+  border-radius: 15px;
+}
+
+.mobile-card {
+  width: 120px;
+  height: 170px;
+  background: palevioletred;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-card img {
+  width: 70px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.mobile-card p {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+
+.selected-img {
+  max-height: 250px;
+  object-fit: contain;
+}
