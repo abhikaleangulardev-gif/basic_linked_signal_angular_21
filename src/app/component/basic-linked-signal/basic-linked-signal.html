@@ -1,0 +1,22 @@
+<p>basic-linked-signal works!</p>
+<hr>
+<div>
+    <p>FullName with LinkedSignal : {{fullname()}}</p>
+</div>
+
+<button class="btn btn-success btn-sm" (click)="onChangeFirstName()">Change FirstName</button>
+
+<hr>
+
+<div>
+   <p>Email Address : {{email()}}</p>
+</div>
+
+<button class="btn btn-outline-primary btn-sm" (click)="onChangeEmailId()">Change email Address</button>
+
+
+<!-- return output :- FullName with LinkedSignal : [Signal: abhishek] kale -->
+
+<!-- so we have newOption this is return function that function invoke then after return a newOption means that [return firstname new value] -->
+
+<!-- FullName with LinkedSignal : abhishek kale -->
